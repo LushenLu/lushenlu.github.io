@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/main.js"></script>
+    <title>One More Jump - Lush Lu</title>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="../"><img src="../media/main/PortfolioTitle.png" alt="Title"></a>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#objects">Objects</a></li>
+                <li><a href="#misc">Miscellaneous</a></li>
+                <li><a class="furthest" href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>One More Jump</h1>
+        <section>
+            <h2 id="characters">Characters</h2>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/one-more-jump/PlayerDrafts.png" alt="Player drafts" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Drafts</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/PlayerFinal.png" alt="Player final" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Final</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/PlayerIdle.gif" alt="Player idle" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Idle</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/PlayerWalk.gif" alt="Player walk" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Walk</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/PlayerJump.gif" alt="Player jump" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Jump</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/PlayerDeath.gif" alt="Player death" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Death</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/PlayerRespawn.gif" alt="Player respawn" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Respawn</h3>
+                </div>
+            </div>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/one-more-jump/EnemyDrafts.png" alt="Enemy drafts"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Enemy Drafts</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/EnemyFinal.png" alt="Enemy final"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Enemy Final</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/EnemyWalk.gif" alt="Enemy walk"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Enemy Walk</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/EnemyDeath.gif" alt="Enemy death"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Enemy Death</h3>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2 id="objects">Objects</h2>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/one-more-jump/EnvironmentConcept.png" alt="Environment concept"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Environment Concept</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/EnvironmentConceptAlt.png" alt="Alternative environment concept"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Alternative Environment Concept</h3>
+                </div>
+            </div>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/one-more-jump/Tree.png" alt="Tree concept"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Tree Concept</h3>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2 id="misc">Miscellaneous</h2>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/one-more-jump/TitleCard.png" alt="One More Jump title" onclick="fullView(this.src, this.alt)">
+                    <h3>Title</h3>
+                </div>
+                <div>
+                    <img src="../media/one-more-jump/TitleScreenConsept.png" alt="Title screen concept" onclick="fullView(this.src, this.alt)">
+                    <h3>Title Screen Concept</h3>
+                </div>
+            </div>
+        </section>
+
+        <div id="fullImageView">
+            <img id="fullImage" src="null" alt="null">
+            <span id="closeButton" onclick="closeFullView()">&times;</span>
+        </div>
+    </main>
+
+    <footer>
+        <h2 id="contacts">Contacts</h2>
+        <ul>
+            <li>Email: ludianshi0305@gmail.com</li>
+            <li>LinkedIn: <a href="www.linkedin.com/in/lush-lu">www.linkedin.com/in/lush-lu</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/main.js"></script>
+    <title>Smite - Lush Lu</title>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="../"><img src="../media/main/PortfolioTitle.png" alt="Title"></a>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#objects">Objects</a></li>
+                <li><a href="#misc">Miscellaneous</a></li>
+                <li><a class="furthest" href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Smite</h1>
+        <section>
+            <h2 id="characters">Characters</h2>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/smite/SmitePlayerV0.png" alt="Player version 0" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Draft</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/SmitePlayerV1.png" alt="Player version 1" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Refined</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/SmitePlayer.png" alt="Player" onclick="fullView(this.src, this.alt)">
+                    <h3>Player Final</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/SmitePlayerIdle.gif" alt="Player Idle"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Player Idle</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/SmitePlayerWalk.gif" alt="Player walk"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Player Walk</h3>
+                </div>
+            </div>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/smite/Demon.png" alt="Demon"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Demon</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/DemonAttack.gif" alt="Demon attack"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Demon Attack</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/DemonDead.png" alt="Demon dead"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Demon Dead</h3>
+                </div>
+            </div>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/smite/Worshipper.png" alt="Worshipper"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Worshipper</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/WorshipperPraying.gif" alt="Worshipper praying"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Worshipper Praying</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/WorshipperDead.png" alt="Worshipper dead"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Worshipper Dead</h3>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2 id="objects">Objects</h2>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/smite/HandCannon.png" alt="Hand cannon"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Hand Cannon</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/Bullet.png" alt="Bullet"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Bullet</h3>
+                </div>
+            </div>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/smite/AltarV1.png" alt="Altar version 1"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Altar Version 1</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/AltarPillar.png" alt="Altar pillar"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Altar Pillar Final</h3>
+                </div>
+                <div>
+                    <img src="../media/smite/AltarOrb.gif" alt="Altar orb"
+                        onclick="fullView(this.src, this.alt)">
+                    <h3>Altar Orb Final</h3>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2 id="misc">Miscellaneous</h2>
+            <div class="portfolio clickable">
+                <div>
+                    <img src="../media/smite/Title.png" alt="Smite Title" onclick="fullView(this.src, this.alt)">
+                    <h3>Title</h3>
+                </div>
+            </div>
+        </section>
+
+        <div id="fullImageView">
+            <img id="fullImage" src="null" alt="null">
+            <span id="closeButton" onclick="closeFullView()">&times;</span>
+        </div>
+    </main>
+
+    <footer>
+        <h2 id="contacts">Contacts</h2>
+        <ul>
+            <li>Email: ludianshi0305@gmail.com</li>
+            <li>LinkedIn: <a href="www.linkedin.com/in/lush-lu">www.linkedin.com/in/lush-lu</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>

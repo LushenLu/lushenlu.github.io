@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/styles.css">
+        <script src="../js/main.js"></script>
+        <title>Eogine - Lush Lu</title>
+    </head>
+    <body>
+        <header>
+            <a class="logo" href="../"><img src="../media/main/PortfolioTitle.png" alt="Title"></a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#characters">Characters</a></li>
+                    <li><a href="#mechs">Mechs</a></li>
+                    <li><a href="#misc">Miscellaneous</a></li>
+                    <li><a class="furthest" href="#contacts">Contacts</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Eogine</h1>
+            <section>
+                <h2 id="characters">Characters</h2>
+                <div class = "portfolio clickable">
+                    <div>
+                        <img src="../media/eogine/YingEr.png" alt="YingEr" onclick="fullView(this.src, this.alt)">
+                        <h3>YingEr</h3>
+                    </div>
+                    <div>
+                        <img src="../media/eogine/Hotaru.png" alt="Hotaru" onclick="fullView(this.src, this.alt)">
+                        <h3>Tokei Hotaru</h3>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2 id="mechs">Mechs</h2>
+                <div class = "portfolio clickable">
+                    <div>
+                        <img src="../media/eogine/EogineUnit1FrontView.png" alt="Eogine Unit 1 Front View"  onclick="fullView(this.src, this.alt)">
+                        <h3>Eogine Unit 1</h3>
+                    </div>
+                    <div>
+                        <img src="../media/eogine/EogineSagaFrontView.png" alt="Eogine Saga Front View"  onclick="fullView(this.src, this.alt)">
+                        <h3>Eogine Unit 2</h3>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2 id="misc">Miscellaneous</h2>
+                <div class = "portfolio clickable">
+                    <div>
+                        <img src="../media/eogine/EonPistons.png" alt="Eon Pistons"  onclick="fullView(this.src, this.alt)">
+                        <h3>Eon Pistons</h3>
+                    </div>
+                    <div>
+                        <img src="../media/eogine/EonRifle.png" alt="Eon Rifle"  onclick="fullView(this.src, this.alt)">
+                        <h3>Eon Rifle</h3>
+                    </div>
+                    <div>
+                        <img src="../media/eogine/EogineCoverArt.png" alt="Eogine Cover" style="object-position: top;"  onclick="fullView(this.src)">
+                        <h3>Cover Art</h3>
+                    </div>
+                    <div>
+                        <img src="../media/eogine/EogineLogo.png" alt="Eogine Logo"  onclick="fullView(this.src, this.alt)">
+                        <h3>Logo</h3>
+                    </div>
+                </div>
+            </section>
+
+            <div id="fullImageView">
+                <img id="fullImage" src="null" alt="null">
+                <span id="closeButton" onclick="closeFullView()">&times;</span>
+            </div>
+        </main>
+
+        <footer>
+            <h2 id="contacts">Contacts</h2>
+            <ul>
+                <li>Email: ludianshi0305@gmail.com</li>
+                <li>LinkedIn: <a href="www.linkedin.com/in/lush-lu">www.linkedin.com/in/lush-lu</a></li>
+            </ul>
+        </footer>
+    </body>
+</html>
